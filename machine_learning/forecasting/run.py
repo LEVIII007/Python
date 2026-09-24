@@ -11,6 +11,7 @@ missing (the amount of data that u expected are not supposed to be)
          u can just adjust it for ur own purpose
 """
 
+import utils.session
 from warnings import simplefilter
 
 import numpy as np
