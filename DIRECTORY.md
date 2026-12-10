@@ -750,6 +750,7 @@
   * Forecasting
     * [Run](machine_learning/forecasting/run.py)
     * Utils
+      * [Http Session](machine_learning/forecasting/utils/http_session.py)
       * [Session](machine_learning/forecasting/utils/session.py)
       * [Transport](machine_learning/forecasting/utils/transport.py)
   * [Frequent Pattern Growth](machine_learning/frequent_pattern_growth.py)
